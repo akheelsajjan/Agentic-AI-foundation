@@ -1,0 +1,12 @@
+pydantic
+python-dotenv
+langchain
+langchain-openai   
+langchain-core
+langchain-community
+pypdf
+PyPDFLoader
+PyMuPDF 
+fiass-cpu
+langchain-pinecone
+pinecone 
